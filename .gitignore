@@ -1,2 +1,4 @@
 tmp
 mise.local.toml
+.env
+.env.*
